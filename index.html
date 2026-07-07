@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDGECUT Furniture</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">EDGECUT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#furnitures">Furnitures</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Login</a></li>
+                    <li class="nav-item ms-3">
+                        <button class="navbar-search-btn" type="button" aria-label="Search">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="2"/>
+                                <path d="M16 16L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<!-- Main content -->
+    <section class="hero-section container my-5" id="home">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+                <h1 class="hero-title">FOR ALL YOUR FURNITURE NEEDS</h1>
+                <p class="hero-text">Find elegant, cozy, and modern furniture that fits your home beautifully.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-warning text-white me-3">Contact Us</a>
+                    <a href="#about" class="btn btn-info text-white">About Us</a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="img/living-room.svg" alt="Furniture and living room illustration" class="hero-image img-fluid">
+                <div class="slider-dots">
+                    <span class="dot active" onclick="currentSlide(0)"></span>
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+<!-- Furniture Section -->
+<section class="container my-5" id="furnitures">
+    <div class="text-center mb-4">
+        <h2 class="fw-bold">OUR FURNITURE</h2>
+        <p class="text-muted">Discover stylish and comfortable furniture pieces for every room in your home.</p>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="img/beanbag.jpg" class="card-img-top furniture-image" alt="Double Stitch Bean Bag">
+                <div class="card-body">
+                    <h5 class="card-title">Double Stitch Bean Bag</h5>
+                    <p class="card-text text-muted">Comfortable lounge chair for living room, bedroom, or office.</p>
+                    <p class="fw-bold text-primary">₹569</p>
+                </div>
+                <div class="card-footer bg-white border-0">
+                    <a href="#" class="btn btn-outline-primary btn-sm">Buy Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="img/sofaset.jpg" class="card-img-top furniture-image" alt="Modern Sofa">
+                <div class="card-body">
+                    <h5 class="card-title">Modern Sofa</h5>
+                    <p class="card-text text-muted">Elegant 5-seater sofa set with movable ottoman.</p>
+                    <p class="fw-bold text-primary">₹14,999</p>
+                </div>
+                <div class="card-footer bg-white border-0">
+                    <a href="#" class="btn btn-outline-primary btn-sm">Buy Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="img/chair2.jpg" class="card-img-top furniture-image" alt="Ergonomic Chair">
+                <div class="card-body">
+                    <h5 class="card-title">Ergonomic Chair</h5>
+                    <p class="card-text text-muted">Premium office chair with lumbar support and footrest.</p>
+                    <p class="fw-bold text-primary">₹8,999</p>
+                </div>
+                <div class="card-footer bg-white border-0">
+                    <a href="#" class="btn btn-outline-primary btn-sm">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- latest blog-->
+</section>
+<section class="about-section container my-5" id="about">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+            <img src="img/about.png" alt="Modern furniture" class="about-image img-fluid rounded shadow">
+        </div>
+        <div class="col-lg-6">
+            <h2 class="fw-bold mb-3">About Us</h2>
+            <p class="text-muted">We create beautiful, functional furniture that transforms everyday spaces into comfortable and stylish retreats. Our designs bring together quality craftsmanship, practical comfort, and modern appeal.</p>
+            <p class="text-muted">From elegant chairs to statement pieces for your living room, every item is selected to add warmth and personality to your home.</p>
+            <a href="#" class="btn btn-primary mt-2">Read More</a>
+        </div>
+    </div>
+</section>
+
+<section class="blog-section container my-5" id="blog">
+    <div class="text-center mb-4">
+        <h2 class="fw-bold">Latest Blog</h2>
+        <p class="text-muted">Explore fresh ideas for transforming your home with comfort, style, and functionality.</p>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="img/indoor.jpg" class="card-img-top blog-image" alt="Modern sofa interior inspiration">
+                <div class="card-body">
+                    <h5 class="card-title">How to Style a Modern Living Room</h5>
+                    <p class="card-text text-muted">Discover simple ways to mix comfort, texture, and statement pieces for a welcoming space.</p>
+                    <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="img/table.jpg" class="card-img-top blog-image" alt="Comfortable bean bag seating idea">
+                <div class="card-body">
+                    <h5 class="card-title">Cozy Bedroom Ideas You’ll Love</h5>
+                    <p class="card-text text-muted">Explore relaxing color palettes and cozy furniture picks that bring warmth to your bedroom.</p>
+                    <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="img/bedroom.jpg" class="card-img-top blog-image" alt="Comfortable bean bag seating idea">
+                <div class="card-body">
+                    <h5 class="card-title">Fresh Ideas for Stylish Interiors</h5>
+                    <p class="card-text text-muted">Blend cozy textures, practical storage, and elegant decor to create a space you truly love.</p>
+                    <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact-section container my-5" id="contact">
+    <div class="text-center mb-4">
+        <h2 class="fw-bold">Contact Us</h2>
+        <p class="text-muted">We’d love to hear from you. Send us a message or visit our showroom.</p>
+    </div>
+
+    <div class="row g-4 align-items-stretch">
+        <div class="col-lg-6">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="Your name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Phone</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="Your phone number">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Your email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="Write your message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card shadow-sm h-100">
+                <div class="card-body p-0">
+                    <iframe src="https://www.google.com/maps?q=Kochi&output=embed" width="100%" height="450" style="border:0; min-height: 100%;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
